@@ -1,0 +1,4 @@
+! version = 2.0
+
++ (calculate|what is|solve|calc) *
+- <call>calc <star2></call>

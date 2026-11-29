@@ -1,0 +1,18 @@
+{
+    "user_profile": {
+        "preferred_name": "",
+        "honorific": "",
+        "observer_name": "Observer",
+        "location": {}
+    },
+    "preferences": {
+        "interests": [],
+        "book_genres": [],
+        "music_genres": [],
+        "disliked_genres": [],
+        "general": []
+    },
+    "explicit_facts": [],
+    "recurring_topics": {},
+    "notable_callbacks": []
+}

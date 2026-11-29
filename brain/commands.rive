@@ -1,0 +1,4 @@
+! version = 2.0
+
++ (open|launch|start) *
+- EXEC_APP: <star2>
